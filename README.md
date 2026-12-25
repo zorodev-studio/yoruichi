@@ -35,3 +35,27 @@
 <p align="center">
   <a href="https://github.com/zorodev-studio"><img src="assets/btn-studio.svg" height="50" alt="More from Zorodev"></a>
 </p>
+
+<details>
+<summary>Read this page as text</summary>
+
+**yoruichi**: Attendance, leave and tasks for small teams.
+
+**What it does**
+
+- **Attendance**: Check in and out, late marks and work from home
+- **Leave**: Balances, half days and two-step approvals
+- **Tasks**: Assign, track and carry unfinished work forward
+- **End-of-day report**: The whole team's day at a glance
+- **Reports**: Monthly attendance grid with CSV export
+- **Invite only**: Admin, team lead and employee roles
+
+**Built with:** Next.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Auth.js
+
+**Status:** Live demo coming soon
+
+**Source code:** private. This page shows what it is, how it looks and where it runs.
+
+**Contact:** [zorodev.exe@gmail.com](mailto:zorodev.exe@gmail.com?subject=yoruichi)
+
+</details>
